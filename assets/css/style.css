@@ -961,6 +961,8 @@ h1.home__typed{
 /*==================== PORTFOLIO ====================*/
 .portfolio__container {
   overflow: initial;
+  --swiper-navigation-sides-offset: -.5rem;
+  --swiper-pagination-bottom: -2.5rem;
 }
 
 .portfolio__content {
@@ -986,26 +988,14 @@ h1.home__typed{
   transform: translateX(0.25rem);
 }
 
-.swiper-button-prev::after,
-.swiper-button-next::after {
-  content: '';
+.swiper-button-prev,
+.swiper-button-next {
+  width: 27px;
 }
 
 .swiper-portfolio-icon {
   font-size: 2rem;
   color: var(--first-color);
-}
-
-.swiper-button-prev {
-  left: -.5rem;
-}
-
-.swiper-button-next {
-  right: -.5rem;
-}
-
-.swiper-container-horizontal > .swiper-pagination-bullets {
-  bottom: -2.5rem;
 }
 
 .swiper-pagination-bullet-active {
@@ -1089,8 +1079,8 @@ h1.home__typed{
     color: var(--first-color-second);
 }
 
-.swiper-container .swiper-pagination-testimonial{
-    bottom: 0;
+.testimonial__container{
+    --swiper-pagination-bottom: 0;
 }
 
 
@@ -1573,14 +1563,9 @@ h1.home__typed{
     .swiper-portfolio-icon{
         font-size: 3.5rem;
     }
-    .swiper-button-prev{
-        left: -3.5rem;
-    }
-    .swiper-button-next{
-        right: -3.5rem;
-    }
-    .swiper-container-horizontal > .swiper-pagination-bullets{
-        bottom: -4.5rem;
+    .portfolio__container{
+        --swiper-navigation-sides-offset: -3.5rem;
+        --swiper-pagination-bottom: -4.5rem;
     }
 
     .contact__form{

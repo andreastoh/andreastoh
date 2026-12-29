@@ -3,3 +3,6 @@
 
 # Design source files (keep locally, don't publish)
 *.psd
+
+# Source maps (never publish to the live site)
+*.map

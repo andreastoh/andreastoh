@@ -103,6 +103,7 @@ let swiperPortfolio = new Swiper('.portfolio__container', {
       navigation: {
         nextEl: '.swiper-button-next',
         prevEl: '.swiper-button-prev',
+        addIcons: false,
       },
       pagination: {
         el: '.swiper-pagination',
